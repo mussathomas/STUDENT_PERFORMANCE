@@ -21,7 +21,7 @@ st.markdown("""
     
     /* Global Styles */
     .stApp {
-        background: linear-gradient(135deg, #1F4E79 0%, #4A90E2 100%);
+        background: llinear-gradient(90deg, #3F2B96 0%, #A8C0FF 100%);
         font-family: 'Poppins', sans-serif;
     }
     
